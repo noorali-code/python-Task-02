@@ -79,9 +79,9 @@ x, y, z = 10, 25, 15
 if x >= y and x >= z:
     print("Maximum:", x)
 elif y >= x and y >= z:
-    print("Maximum:", y)
+    print("Max:", y)
 else:
-    print("Maximum:", z)
+    print("Max:", z)
 print()
 
 # Loops
